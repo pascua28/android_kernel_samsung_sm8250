@@ -14,9 +14,9 @@
 /plugin/;
 
 #include "../common/kona-sec-common.dtsi"
-#include "../common/kona-sec-laa-chn-jpn.dtsi"
 
 #include "kona-sec-x1q-r14.dtsi"
+#include "../common/kona-sec-laa-chn-jpn.dtsi"
 
 / {
 	model = "Samsung X1Q CHN PROJECT - PVR Rev05 (board-id,14)";
